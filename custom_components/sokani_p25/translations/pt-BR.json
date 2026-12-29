@@ -1,0 +1,38 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Selecionar Sokani P25",
+        "description": "Escolha o painel LED na lista abaixo:",
+        "data": {
+          "address": "Dispositivo"
+        }
+      },
+      "bluetooth_confirm": {
+        "title": "Confirmar Sokani P25",
+        "description": "Deseja adicionar o painel {name} ao Home Assistant?"
+      }
+    },
+    "abort": {
+      "already_configured": "Este painel já está configurado.",
+      "no_devices_found": "Nenhum painel STP25 encontrado via Bluetooth. Verifique se ele está ligado e com o app SS LED fechado."
+    }
+  },
+  "exceptions": {
+    "not_found": {
+      "message": "{name} não foi encontrado via Bluetooth. Verifique se está ligado e ao alcance."
+    },
+    "connection_failed": {
+      "message": "Não foi possível conectar ao {name}. Feche o app SS LED e tente novamente."
+    },
+    "command_failed": {
+      "message": "Falha ao enviar o comando para {name}."
+    },
+    "no_ack": {
+      "message": "{name} não confirmou o comando."
+    },
+    "rejected": {
+      "message": "{name} recusou o comando."
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Select Sokani P25",
+        "description": "Choose the LED panel from the list below:",
+        "data": {
+          "address": "Device"
+        }
+      },
+      "bluetooth_confirm": {
+        "title": "Confirm Sokani P25",
+        "description": "Do you want to add the panel {name} to Home Assistant?"
+      }
+    },
+    "abort": {
+      "already_configured": "This panel is already configured.",
+      "no_devices_found": "No STP25 panel found via Bluetooth. Check that it is powered on and the SS LED app is closed."
+    }
+  },
+  "exceptions": {
+    "not_found": {
+      "message": "{name} was not found via Bluetooth. Check that it is powered on and in range."
+    },
+    "connection_failed": {
+      "message": "Could not connect to {name}. Close the SS LED app and try again."
+    },
+    "command_failed": {
+      "message": "Sending the command to {name} failed."
+    },
+    "no_ack": {
+      "message": "{name} did not acknowledge the command."
+    },
+    "rejected": {
+      "message": "{name} rejected the command."
+    }
+  }
+}
